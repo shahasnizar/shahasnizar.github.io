@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VidFlow Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.55; max-width: 40rem; margin: 2rem auto; padding: 0 1.25rem; color: inherit; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 1.75rem; }
+    a { color: #0A84FF; }
+    ul { padding-left: 1.2rem; }
+    .meta { opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta"><strong>VidFlow</strong> (also shown as <strong>Video Browser</strong>) (“the App”, “we”, “us”)<br />Last updated: 27 November 2026</p>
+
+  <p>This Privacy Policy explains how the App handles information when you use it on iOS or Android. The App is a private web browser with optional video download, offline file management, Picture in Picture, and related media tools.</p>
+
+  <h2>Summary</h2>
+  <ul>
+    <li>We do <strong>not</strong> require an account or operate a VidFlow cloud backend for your browsing history, bookmarks, downloads, or vault files.</li>
+    <li>Browsing and media data you create in the App stay on <strong>your device</strong>, except when you visit third-party websites (those sites receive the usual web request data under their own policies).</li>
+    <li>We do <strong>not</strong> sell personal information and do <strong>not</strong> use third-party analytics or advertising SDKs in the builds described by this project.</li>
+    <li>Apple’s privacy manifest for the iOS app declares that the App does not track you across apps or websites owned by other companies.</li>
+  </ul>
+
+  <h2>Who this policy covers</h2>
+  <p>This policy covers the VidFlow / Video Browser mobile apps and the informational pages linked from Settings → About (including this page). It does not govern third-party websites, video platforms, or casting receivers you open or connect to through the App.</p>
+
+  <h2>Information stored on your device</h2>
+  <p>Depending on how you use the App, the following may be stored locally:</p>
+  <ul>
+    <li><strong>Browsing history</strong> — URLs and related metadata for pages you visit in normal browsing, so you can reopen them. Private browsing sessions are not added to the normal history list.</li>
+    <li><strong>Bookmarks</strong> — pages you save, including any items you place in private / locked bookmark areas.</li>
+    <li><strong>Website data</strong> — cookies, local storage, and similar data kept by the system web engine (WKWebView on iOS, WebView on Android) for sites you visit.</li>
+    <li><strong>Downloads and Files</strong> — video and other files you choose to save, plus download progress and related sidecar metadata needed to manage those files.</li>
+    <li><strong>Private Vault</strong> — files you hide or import into vault storage on the device. On iOS, unlocking private bookmarks or hidden downloads may use Face ID / device biometrics or your device passcode when you enable those protections.</li>
+    <li><strong>Settings and preferences</strong> — for example appearance, Block Ads &amp; Pop-ups, Picture in Picture, Content Filtering mode, and Download in Background, stored via the platform preferences APIs (such as UserDefaults on iOS).</li>
+  </ul>
+  <p>Uninstalling the App removes its app sandbox data, subject to any device backups or exports you control.</p>
+
+  <h2>Permissions we may request</h2>
+  <ul>
+    <li><strong>Network access</strong> — required to load websites and to download media you request.</li>
+    <li><strong>Notifications</strong> — optional; used to notify you when a download finishes (iOS local notifications; Android may also use notification / foreground-service permissions while a download runs).</li>
+    <li><strong>Photos / media library (iOS)</strong> — only if you choose to import photos or videos into the Private Vault.</li>
+    <li><strong>Face ID / biometrics (iOS)</strong> — only to unlock private bookmarks or hidden downloads when you use those features.</li>
+  </ul>
+  <p>The App does not request access to your contacts, precise location, microphone, or camera for its core browsing and download features.</p>
+
+  <h2>How features use data (on-device)</h2>
+  <ul>
+    <li><strong>Block Ads &amp; Pop-ups</strong> — when enabled, the App applies on-device request blocking and page scripts to reduce third-party ads, pop-ups, and some in-page overlays (including optional YouTube in-stream ad reduction after reload). Filtering runs in the App / web engine; it is not a cloud “privacy VPN.”</li>
+    <li><strong>Content Filtering</strong> — optional layout modes (Standard / Optimal / Minimal) that trim site chrome on supported sites such as YouTube, Vimeo, and Dailymotion via on-device scripts.</li>
+    <li><strong>Picture in Picture &amp; background audio</strong> — may keep media sessions active when you leave the App so playback can continue; this uses system media APIs and does not send your viewing history to us.</li>
+    <li><strong>Downloads</strong> — files are written to the App’s private storage (or vault paths you choose). Some streams work best with the App open; background download, when enabled, may keep a system background or foreground task alive until the transfer finishes.</li>
+    <li><strong>Cast</strong> — when you cast, stream addresses and related media metadata are sent to the casting receiver or protocol you select, not to a VidFlow analytics server.</li>
+  </ul>
+
+  <h2>Third-party websites and services</h2>
+  <p>When you browse or play media, your device communicates directly with the websites and CDNs you contact. Those parties may collect IP address, cookies, watch activity, and other data under <em>their</em> privacy policies. The App can load arbitrary http and https sites you navigate to; cleartext (http) sites are allowed so the browser can open destinations you choose.</p>
+  <p>We do not control third-party content, ads served by those sites when blocking is off, or their data practices.</p>
+
+  <h2>What we do not collect</h2>
+  <ul>
+    <li>No VidFlow user accounts or cloud sync of history, bookmarks, or vault files in the current product setup.</li>
+    <li>No third-party analytics, crash-reporting, or advertising SDKs in the current repository builds.</li>
+    <li>No sale of personal information.</li>
+    <li>No cross-app tracking as declared in the iOS privacy manifest (<code>NSPrivacyTracking</code> is false; no tracking domains listed).</li>
+  </ul>
+  <p>If you email us for support, we receive whatever you include in that message (such as your email address and a description of the issue) and use it only to respond.</p>
+
+  <h2>Children</h2>
+  <p>The App is not directed at children under 13 (or the equivalent minimum age in your country). Do not use it to store sensitive information belonging to children. We do not knowingly collect personal information from children.</p>
+
+  <h2>Data retention and your choices</h2>
+  <ul>
+    <li>Clear browsing history, website data, and manage or delete downloads from in-app Settings (History &amp; Data / equivalent on Android) and Files.</li>
+    <li>Revoke notification, Face ID, or Photos permission in system Settings.</li>
+    <li>Turn off Block Ads &amp; Pop-ups, Content Filtering, Picture in Picture, or background download at any time.</li>
+    <li>Uninstall the App to remove its local data (again subject to your own backups).</li>
+  </ul>
+  <p>Because core product data is stored on your device and not on our servers, most privacy requests are fulfilled by using these in-app and system controls.</p>
+
+  <h2>Security</h2>
+  <p>Local files live in the App sandbox. Vault and private bookmark protections rely on platform biometrics / passcode where you enable them. No method of electronic storage is perfectly secure; protect your device with a passcode and keep the OS updated.</p>
+
+  <h2>International users</h2>
+  <p>The App processes information on your device wherever you use it. If you contact us by email, that correspondence may be processed where we or our email provider operate.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>We may update this Privacy Policy from time to time. The “Last updated” date at the top will change when we do. Continued use of the App after an update means you acknowledge the revised policy. Material changes may also be noted on the Support page when practical.</p>
+
+  <h2>Contact</h2>
+  <p>Privacy questions or requests: <a href="mailto:shahasnizar@gmail.com?subject=VidFlow%20Privacy">shahasnizar@gmail.com</a><br />
+  Also see <a href="support.html">Support</a>.</p>
+
+  <p><a href="terms.html">Terms of Use</a> · <a href="support.html">Support</a></p>
+</body>
+</html>
